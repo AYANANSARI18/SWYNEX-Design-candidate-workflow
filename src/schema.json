@@ -1,0 +1,7 @@
+{
+  "application_id": { "required": true, "pattern": "^APPLICATION-\\d{4}$" },
+  "role": { "required": true, "allowed": ["owner", "agent", "requester"] },
+  "status": { "required": true, "allowed": ["pending", "open", "closed"] },
+  "submitted_date": { "required": true },
+  "reviewer_role": { "required": true, "allowed": ["recruiter", "viewer"] }
+}

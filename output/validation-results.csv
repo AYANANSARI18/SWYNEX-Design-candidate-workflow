@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,24 of 24 valid,24 of 24 valid,PASS,evidence/test-log.txt
+T02,Missing or empty input,status is missing,status is missing,PASS,evidence/test-log.txt
+T03,Constraint violation: viewer moves pending to open,rejected,rejected,PASS,evidence/test-log.txt
+T04,Recruiter skips from pending to closed,rejected,rejected,PASS,evidence/test-log.txt
+T05,Candidate submits a new application,allowed,allowed,PASS,evidence/test-log.txt
+T06,Candidate reads another candidate's application,rejected,rejected,PASS,evidence/test-log.txt

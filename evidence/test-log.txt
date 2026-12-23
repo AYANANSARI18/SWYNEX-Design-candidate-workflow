@@ -1,0 +1,8 @@
+PASS  T01  Normal input | expected: 24 of 24 valid | observed: 24 of 24 valid
+PASS  T02  Missing or empty input | expected: status is missing | observed: status is missing
+PASS  T03  Constraint violation: viewer moves pending to open | expected: rejected | observed: rejected
+PASS  T04  Recruiter skips from pending to closed | expected: rejected | observed: rejected
+PASS  T05  Candidate submits a new application | expected: allowed | observed: allowed
+PASS  T06  Candidate reads another candidate's application | expected: rejected | observed: rejected
+
+6 passed, 0 failed
